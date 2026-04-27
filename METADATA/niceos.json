@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-data-section:perl-data-section:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Encode)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(MRO::Compat) >= 0.09",
+      "perl(Sub::Exporter) >= 0.979",
+      "perl(Test::FailWarnings)",
+      "perl(Test::More) >= 0.96",
+      "perl(base)",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Data-Section@0.200008-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d83c4243bd71a33e9e34993523f10a848d6b53e61b9bfcc29c14ab4997ad3c58",
+  "metadata_format": 2,
+  "package_dir": "perl-Data-Section",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Data-Section.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Data-Section-0.200008.tar.gz",
+        "gost12": "4d9caf4403a80b11fdf12553d0afce5d9b6282e2ca434765c1a071b70f7d8201",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Data-Section-0.200008.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Data-Section-0.200008.tar.gz",
+        "sha256": "83acc7a55d3dd7ed36e9d78d350af3138c69cfa178a44765822712ff433b990e",
+        "size": 22583,
+        "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Data-Section-0.200008.tar.gz",
+        "wanted": "Data-Section-0.200008.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.200008-1",
+    "gost12": "c2dbcb30ef59ade7b5e3f1d39930a1f90ee1e431c15d07bebe5e6a4ded9adf32",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Data-Section",
+    "preprocessed_sha256": "4903397a4e80127687e1bbe1baf3482e8418101c19933f4242fa062626e2246f",
+    "release": "1",
+    "sha256": "935248c739c90645b7ce91ce5c1113454ff949d7eabd0de2947c7f1689a1f298",
+    "summary": "Read multiple hunks of data out of your DATA section",
+    "url": "https://metacpan.org/release/Data-Section",
+    "version": "0.200008"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

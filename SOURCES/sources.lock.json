@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Data-Section-0.200008.tar.gz",
+      "gost12": "4d9caf4403a80b11fdf12553d0afce5d9b6282e2ca434765c1a071b70f7d8201",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Data-Section-0.200008.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Data-Section-0.200008.tar.gz",
+      "sha256": "83acc7a55d3dd7ed36e9d78d350af3138c69cfa178a44765822712ff433b990e",
+      "size": 22583,
+      "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Data-Section-0.200008.tar.gz",
+      "wanted": "Data-Section-0.200008.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Data-Section",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.200008-1",
+    "name": "perl-Data-Section",
+    "release": "1",
+    "version": "0.200008"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Data-Section.spec",
+    "gost12": "c2dbcb30ef59ade7b5e3f1d39930a1f90ee1e431c15d07bebe5e6a4ded9adf32",
+    "preprocessed_sha256": "4903397a4e80127687e1bbe1baf3482e8418101c19933f4242fa062626e2246f",
+    "sha256": "935248c739c90645b7ce91ce5c1113454ff949d7eabd0de2947c7f1689a1f298"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Data-Section"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Data-Section",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Data-Section"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.200008-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "935248c739c90645b7ce91ce5c1113454ff949d7eabd0de2947c7f1689a1f298"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d83c4243bd71a33e9e34993523f10a848d6b53e61b9bfcc29c14ab4997ad3c58"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Data-Section@0.200008-1",
+      "type": "library",
+      "version": "0.200008-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "83acc7a55d3dd7ed36e9d78d350af3138c69cfa178a44765822712ff433b990e"
+        }
+      ],
+      "name": "Data-Section-0.200008.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Data-Section-0.200008.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Data-Section-0.200008.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Data-Section"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Data-Section",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Data-Section"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.200008-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "935248c739c90645b7ce91ce5c1113454ff949d7eabd0de2947c7f1689a1f298"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d83c4243bd71a33e9e34993523f10a848d6b53e61b9bfcc29c14ab4997ad3c58"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Data-Section@0.200008-1",
+      "type": "library",
+      "version": "0.200008-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
